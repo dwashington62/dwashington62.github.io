@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ summary or site.description }}">
+<link rel="canonical" href="{{ canonical or site.canonicalHome }}">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+{% include "partials/header.njk" %}
+<main id="main" data-pagefind-body>
+{{ content | safe }}
+</main>
+{% include "partials/footer.njk" %}
+{% include "partials/search.njk" %}
+</body>
+</html>

@@ -1,0 +1,64 @@
+# Pages CMS configuration - https://pagescms.org/docs/configuration/
+media:
+  input: src/assets/images
+  output: /assets/images
+
+content:
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: src/blog
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, category]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: ["Formation & Hegemony", "Presentation", "Digital Humanities", "Teaching", "Public Theology"]
+      - { name: summary, label: Summary (shown on cards and in search), type: text, required: true }
+      - { name: canonical, label: Canonical link (original on Humanities Commons), type: string }
+      - { name: permalink, label: Web address on this site, type: string }
+      - { name: body, label: Body, type: rich-text }
+
+  - name: pages
+    label: Portfolio Pages
+    type: collection
+    path: src/pages
+    view:
+      fields: [navTitle, title]
+      primary: title
+      sort: [order]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: navTitle, label: Short title, type: string }
+      - { name: order, label: Order, type: number }
+      - { name: summary, label: Summary, type: text }
+      - { name: canonical, label: Canonical link (original on Humanities Commons), type: string }
+      - { name: permalink, label: Web address on this site, type: string }
+      - { name: layout, label: Layout, type: string, hidden: true, default: layouts/page.njk }
+      - { name: tags, label: Tags, type: string, hidden: true, default: pages }
+      - { name: body, label: Body, type: rich-text }
+
+  - name: site
+    label: Site Settings
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: name, label: Site name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: description, label: Description, type: text }
+      - { name: url, label: Humanities Commons URL, type: string }
+      - { name: blogIntro, label: Blog intro, type: text }
+      - { name: email, label: Contact email, type: string }
+      - { name: canonicalHome, label: Canonical home link, type: string }
+      - { name: orcid, label: ORCID link, type: string }
