@@ -1,3 +1,4 @@
+[![Deploy Eleventy site to GitHub Pages](https://github.com/dwashington62/dwashington62.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/dwashington62/dwashington62.github.io/actions/workflows/deploy.yml)
 # Daryl M. Washington - Portfolio (Eleventy)
 
 Faith. Justice. Memory. Belonging.
