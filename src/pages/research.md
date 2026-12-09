@@ -1,14 +1,16 @@
 ---
-title: "Research"
-navTitle: "Research"
+title: Research
+navTitle: Research
 order: 4
-summary: "Research Digital Humanities as Public Ministry Explore This Digital Humanities Project its approach to Public Ministry read more Digital Humanities Portfolio by Daryl Washigton…"
-canonical: "https://dwashington62.hcommons.org/research-resisting-nationalism-and-christian-hegemony/"
-permalink: "/research/"
-layout: "layouts/page.njk"
-tags: "pages"
+summary: >-
+  Research Digital Humanities as Public Ministry Explore This Digital Humanities
+  Project its approach to Public Ministry read more Digital Humanities Portfolio
+  by Daryl Washington…
+canonical: https://dwashington62.hcommons.org/research-resisting-nationalism-and-christian-hegemony/
+permalink: /research/
+layout: layouts/page.njk
+tags: pages
 ---
-
 <h3>Digital Humanities as Public Ministry</h3>
 <p>Explore This Digital Humanities Project its approach to Public Ministry</p>
 <div>
