@@ -1,1 +1,26 @@
-<footer>© 2026 Daryl M. Washington · Faith. Justice. Memory. Belonging. · Open Access on Humanities Commons</footer>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 {{ site.name | escape }} · {{ site.tagline | escape }} · <a href="{{ site.url | escape }}">Humanities Commons</a></p>
+    <p>Original writing by {{ site.name | escape }} is licensed under
+      <a class="license" href="{{ site.licenseUrl }}" rel="license">
+        <svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="10" cy="10" r="8.5"/>
+            <path d="M9.5 8.5a1.6 1.6 0 1 0 0 3m4.5-3a1.6 1.6 0 1 0 0 3"/>
+            <circle cx="30" cy="10" r="8.5"/>
+          </g>
+          <g fill="currentColor">
+            <circle cx="30" cy="6" r="1.5"/>
+            <path d="M27.5 8h5v4.5h-1v3h-3v-3h-1z"/>
+          </g>
+        </svg>
+        CC BY 4.0</a>.
+    </p>
+    <nav aria-label="Syndication and credits">
+      <ul class="footer-links" role="list">
+        <li><a href="/feed/feed.xml">feed</a></li>
+        <li><a href="/credits.txt">Credits</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

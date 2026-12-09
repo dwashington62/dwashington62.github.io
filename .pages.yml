@@ -60,5 +60,7 @@ content:
       - { name: url, label: Humanities Commons URL, type: string }
       - { name: blogIntro, label: Blog intro, type: text }
       - { name: email, label: Contact email, type: string }
-      - { name: canonicalHome, label: Canonical home link, type: string }
+      - { name: publicUrl, label: Published portfolio URL, type: string }
+      - { name: blogTitle, label: Blog title, type: string }
+      - { name: licenseUrl, label: Content license URL, type: string }
       - { name: orcid, label: ORCID link, type: string }

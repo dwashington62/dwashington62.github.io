@@ -1,0 +1,15 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for entry in collections.all %}
+  {%- if entry.data.layout and entry.url %}
+    {%- set url = entry.url | absoluteUrl(site.publicUrl) %}
+    {%- if not entry.data.canonical or entry.data.canonical == url %}
+  <url><loc>{{ url | escape }}</loc></url>
+    {%- endif %}
+  {%- endif %}
+{%- endfor %}
+</urlset>

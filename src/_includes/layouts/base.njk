@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
-<meta name="description" content="{{ summary or site.description }}">
-<link rel="canonical" href="{{ canonical or site.canonicalHome }}">
+<title>{% if title %}{{ title | escape }} | {% endif %}{{ site.name | escape }}</title>
+<meta name="description" content="{{ (summary or site.description) | escape }}">
+<meta name="generator" content="Eleventy {{ generatorVersion }}">
+<link rel="canonical" href="{{ (canonical or (page.url | absoluteUrl(site.publicUrl))) | escape }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.blogTitle | escape }} (Atom)" href="/feed/feed.xml">
+<link rel="alternate" type="application/feed+json" title="{{ site.blogTitle | escape }} (JSON Feed)" href="/feed/feed.json">
+<link rel="author" href="/humans.txt">
+<link rel="icon" href="/assets/images/logo-small.webp" type="image/webp">
 <link rel="stylesheet" href="/assets/css/style.css">
-<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
 </head>
 <body>
+<div class="site-frame">
 <a class="skip-link" href="#main">Skip to main content</a>
 {% include "partials/header.njk" %}
-<main id="main" data-pagefind-body>
+<main id="main" tabindex="-1" data-pagefind-body>
 {{ content | safe }}
 </main>
 {% include "partials/footer.njk" %}
+</div>
 {% include "partials/search.njk" %}
 </body>
 </html>

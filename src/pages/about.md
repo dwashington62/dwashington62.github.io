@@ -9,7 +9,7 @@ layout: "layouts/page.njk"
 tags: "pages"
 ---
 
-<figure><img alt="Portrait of Daryl M. Washington in a blue suit" height="1024" loading="lazy" src="https://hcommons.org/app/uploads/sites/1005528/2026/10/Daryl-Headhsot-blue-suit-1024x1024.jpg" width="1024"/></figure>
+<figure><img alt="Portrait of Daryl M. Washington in a blue suit" height="1024" loading="lazy" decoding="async" src="/assets/images/portrait.jpg" width="1024"/></figure>
 <p>Pastor Daryl M. Washington was born and raised in Brooklyn, New York where he attended local area public schools. He went on to further his education at Allegheny College in Meadville PA and graduated with a Bachelor of Science degree in Clinical Psychology.</p>
 <p>Pastor Washington received his formal training at The Bethlehem Baptist Church (Spring House PA) under the leadership of Pastor Charles Warren Quann and went on to obtain a Master of Divinity from Lutheran Theological Seminary’s Urban Theological Institute.  During his season at Bethlehem Baptist Church, Pastor Washington was appointed to various positions of leadership within the church including Worship Leader and Outreach Minister. His other assignments included Deacon Training and mentoring newly licensed ministers.</p>
 <p>After years of combined Interim Pastorships, Associate Pastorates and Youth Pastor experiences at various churches, God relocated Pastor Washington to the Washington DC area where he was called as Senior Pastor of the St Mary’s Baptist Church in NW Washington DC. Pastor Washington served the SMBC Family for over eight years. During his tenure he taught Discipleship versus Membership and the difference between  Religion and a Personal Relationship with Jesus Christ.</p>

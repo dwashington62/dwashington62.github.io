@@ -1,0 +1,9 @@
+---
+permalink: /feed/twtxt.txt
+eleventyExcludeFromCollections: true
+---
+# nick = dwashington62
+# url = {{ page.url | absoluteUrl(site.publicUrl) | safe }}
+{% for post in collections.posts | reverse -%}
+{{ post.date | dateTime }}	{{ post.data.title | twtxtTitle | safe }} {{ post.url | absoluteUrl(site.publicUrl) | safe }}
+{% endfor -%}

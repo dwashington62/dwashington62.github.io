@@ -1,31 +1,73 @@
-// The only script on the site: opens the Pagefind search pop-up.
-// Shortcut: Control+K (Windows/Linux) or Command+K (Mac). Escape closes it.
-(function () {
-  let ui;
-  function dialog() { return document.querySelector(".search-modal"); }
-  function open() {
-    const d = dialog();
-    if (!d) return;
-    if (!ui && window.PagefindUI) {
-      ui = new PagefindUI({ element: "#search", showSubResults: true, showImages: false, resetStyles: false });
-    }
-    if (!d.open) d.showModal();
-    setTimeout(() => { const i = d.querySelector("input"); if (i) { i.focus(); i.select(); } }, 30);
+const dialog = document.querySelector(".search-modal");
+const searchButton = document.querySelector("[data-search-open]");
+const searchStatus = dialog.querySelector(".search-status");
+let searchReady;
+
+async function loadSearch() {
+  const css = document.createElement("link");
+  css.rel = "stylesheet";
+  css.href = "/pagefind/pagefind-ui.css";
+
+  const script = document.createElement("script");
+  script.src = "/pagefind/pagefind-ui.js";
+
+  const loaded = [css, script].map((asset) => new Promise((resolve, reject) => {
+    asset.addEventListener("load", resolve, { once: true });
+    asset.addEventListener("error", reject, { once: true });
+    document.head.append(asset);
+  }));
+
+  try {
+    await Promise.all(loaded);
+    new window.PagefindUI({ element: "#search", showSubResults: true, showImages: false, resetStyles: false });
+    const results = dialog.querySelector("#search");
+    const announcement = dialog.querySelector("#search-results-status");
+    new MutationObserver(() => {
+      const message = results.querySelector(".pagefind-ui__message")?.textContent || "";
+      if (announcement.textContent !== message) announcement.textContent = message;
+    }).observe(results, { childList: true, characterData: true, subtree: true });
+  } catch (error) {
+    css.remove();
+    script.remove();
+    searchReady = undefined;
+    throw error;
   }
-  // Capture phase so the shortcut works even while typing in a field,
-  // and before the browser's own Ctrl+K / Cmd+K action.
-  window.addEventListener("keydown", (e) => {
-    const k = (e.key || "").toLowerCase();
-    if (k === "k" && (e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey) {
-      e.preventDefault();
-      e.stopPropagation();
-      const d = dialog();
-      if (d && d.open) d.close(); else open();
+}
+
+async function openSearch() {
+  if (dialog.open) return;
+  dialog.showModal();
+  const close = dialog.querySelector(".close");
+
+  if (!searchReady) {
+    searchStatus.textContent = "Loading search…";
+    searchReady = loadSearch();
+  }
+  try {
+    await searchReady;
+    searchStatus.textContent = "";
+    if (dialog.open && document.activeElement === close) {
+      const input = dialog.querySelector("input");
+      input.focus();
+      input.select();
     }
-  }, { capture: true });
-  document.addEventListener("click", (e) => {
-    if (e.target.closest("[data-search-open]")) open();
-    const d = dialog();
-    if (d && e.target === d) d.close(); // click on the dimmed backdrop closes it
-  });
-})();
+  } catch {
+    searchStatus.textContent = "Search could not load. Close this window and try again.";
+  }
+}
+
+searchButton.hidden = false;
+searchButton.addEventListener("click", openSearch);
+dialog.addEventListener("click", (event) => {
+  if (event.target !== dialog) return;
+  const bounds = dialog.getBoundingClientRect();
+  if (event.clientX < bounds.left || event.clientX > bounds.right ||
+      event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+});
+window.addEventListener("keydown", (event) => {
+  if (event.key.toLowerCase() !== "k" || !(event.ctrlKey || event.metaKey) ||
+      event.altKey || event.shiftKey) return;
+  event.preventDefault();
+  if (dialog.open) dialog.close();
+  else openSearch();
+});
