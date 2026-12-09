@@ -4,15 +4,20 @@ permalink: /
 ---
 
 
-<section id="home" class="hero" aria-labelledby="hero-title"><div class="wrap"><div class="hero-copy">
+<section id="home" class="hero" aria-labelledby="hero-title"><div class="hero-copy">
 <p class="eyebrow">Digital Humanities Portfolio</p>
 <h1 id="hero-title">Resisting Nationalism and Christian Hegemony</h1>
-<h2>A Decolonial Digital Humanities and Public Theology Project</h2>
+<p class="hero-subtitle">A Decolonial Digital Humanities and Public Theology Project</p>
 <p class="lead">Exploring how faith, history, and digital tools can expose systems of domination, recover marginalized narratives, and help Christian communities practice liberation, shared power, and unity in Christ.</p>
-<div class="actions"><a class="btn btn-gold" href="#projects">Explore the Work →</a><a class="btn btn-ghost" href="#research"><span class="play" aria-hidden="true"></span>Read the Vision</a></div>
-</div></div></section>
+<div class="actions"><a class="btn btn-gold" href="#projects">Explore the Work <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#research">Read the Vision</a></div>
+</div>
+<img class="hero-image" src="/assets/images/hero-scene.webp"
+  srcset="/assets/images/hero-scene-800.webp 800w, /assets/images/hero-scene.webp 1440w"
+  sizes="(min-width: 96rem) 670px, (min-width: 84rem) 44vw, (min-width: 44rem) 41vw, 94vw"
+  width="1440" height="1080" alt="White wooden church with a cross atop its steeple" fetchpriority="high">
+</section>
 
-<section id="methods" class="methods" aria-label="Methods"><ul class="wrap">
+<section id="methods" class="methods" aria-labelledby="methods-title"><h2 class="visually-hidden" id="methods-title">Methods</h2><ul class="wrap" role="list">
 <li><div class="ic g"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>DIGITAL MAPPING</h3><p>People, land, institutions,<br>and power</p></li>
 <li><div class="ic r"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3"/><circle cx="5" cy="18" r="2.3"/><circle cx="19" cy="18" r="2.3"/><path d="M11 7 6.2 16M13 7l4.8 9M7.3 18h9.4"/></svg></div><h3>NETWORK ANALYSIS</h3><p>Connections, influence,<br>and ideology</p></li>
 <li><div class="ic o"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div><h3>TEXTUAL ANALYSIS</h3><p>Language, narratives,<br>and meaning</p></li>
@@ -24,22 +29,22 @@ permalink: /
 <aside class="band" aria-label="Guiding conviction"><q>Another world is possible, and a more faithful church can help build it.</q><div class="tags">Faith / Justice / Memory / Belonging</div></aside>
 
 <section id="about" class="about" aria-labelledby="about-title">
-<div class="photo" role="img" aria-label="Portrait of Daryl M. Washington smiling, wearing a dark suit and glasses"></div>
+<img class="photo" src="/assets/images/portrait.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="Daryl M. Washington smiling in a blue suit and glasses">
 <div class="bio"><p class="eyebrow">Pastor &nbsp;|&nbsp; Teacher &nbsp;|&nbsp; Scholar &nbsp;|&nbsp; Public Theologian</p><h2 id="about-title">About Me</h2>
 <p>I am Daryl M. Washington, a Doctor of Ministry candidate, pastor, teacher, and public theologian. My work sits at the intersection of faith, decolonial thought, and digital humanities. I am committed to helping communities recognize and resist Christian nationalism and other systems of domination, while cultivating practices of Christian formation rooted in justice, shared power, and unity in Christ.</p>
-<a class="btn btn-outline" href="#research">Read My Full Story →</a></div>
+<a class="btn btn-outline" href="/about/">Read My Full Story →</a></div>
 <div class="crq"><p class="eyebrow">Central Research Question</p><p>How can Digital Humanities methods, informed by decolonial and public theology, expose and resist the historical and contemporary relationships among nationalism, Christian hegemony, race, colonial power, and Christian formation while helping Christian communities imagine practices of faith rooted in liberation, shared power, justice, and unity in Christ?</p></div>
 <div class="pull"><blockquote>“Faithful memory can disrupt unjust power and open the imagination to new possibilities.”</blockquote><hr><div class="tags">People / Land / Faith<br>Justice / Belonging</div></div>
 </section>
 
 <section id="research" class="block"><div class="wrap">
-<p class="eyebrow">Research</p><h2 class="section-title">DH as Public Ministry</h2>
+<p class="eyebrow">Research</p><h2 class="section-title">Digital Humanities as Public Ministry</h2>
 <p class="lede">My DMin vocational project, <em>DH as Public Ministry: Reimagining Formation beyond Christian Hegemony</em>, uses digital humanities methods to examine how Christian hegemony operates within ministerial formation — and is hosted on Humanities Commons as open-access, publicly engaged scholarship.</p>
 <div class="cards">
 <div class="card"><h3>Who is formation for?</h3><p>Examining whose voices, prayers, and theological frameworks are treated as the universal norm in formation curricula.</p></div>
 <div class="card"><h3>Where does power flow?</h3><p>Mapping who gets named, tagged, linked, cited, and archived — and who is systematically left out.</p></div>
 <div class="card"><h3>Knowledge for the people</h3><p>Committed to open access so practitioners and under-resourced congregations can reach the work.</p></div>
-<p><a class="text-link" href="/research/">Explore the research →</a></p></div></div></section>
+</div><p><a class="text-link" href="/research/">Explore the research →</a></p></div></section>
 
 <section id="projects" class="block alt"><div class="wrap">
 <p class="eyebrow">Projects</p><h2 class="section-title">Current Work</h2>
@@ -71,18 +76,25 @@ permalink: /
 <p class="lede">All of the portfolio's pages from Humanities Commons, now in one place.</p>
 <div class="cards">
 {%- for p in collections.pages | sort(false, false, "data.order") %}
-<div class="card"><h3><a href="{{ p.url }}">{{ p.data.navTitle }}</a></h3><p>{{ p.data.summary }}</p></div>
+<div class="card card-link">
+  <h3><a href="{{ p.url }}">{{ p.data.navTitle or p.data.title }} <span aria-hidden="true">→</span></a></h3>
+  <p>{{ p.data.summary }}</p>
+</div>
 {%- endfor %}
 </div></div></section>
 
 <section id="blog" class="blog" aria-labelledby="blog-title"><div class="wrap"><p class="eyebrow">The Unsilenced Ministry</p><h2 class="section-title" id="blog-title">From the Blog</h2><p class="lede">{{ site.blogIntro }}</p><div class="post-grid">
 {%- for post in collections.posts | reverse | head(6) %}
-<article class="post"><p class="post-meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time> · {{ post.data.category }}</p><h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3><p>{{ post.data.summary }}</p><a class="text-link" href="{{ post.url }}">Read the post<span class="visually-hidden">: {{ post.data.title }}</span> →</a></article>
+<article class="post card-link">
+  <p class="post-meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time> · {{ post.data.category }}</p>
+  <h3><a href="{{ post.url }}">{{ post.data.title }} <span aria-hidden="true">→</span></a></h3>
+  <p>{{ post.data.summary }}</p>
+</article>
 {%- endfor %}
 </div><a class="btn btn-outline" href="/blog/">View All Posts →</a></div></section>
 
 <section id="contact" class="contact"><div class="wrap">
 <p class="eyebrow">Contact</p><h2 class="section-title">Let's Connect</h2>
 <p>Practitioners, formation directors, community theologians, and anyone interested in this work are warmly invited to join the conversation. Your voice belongs here.</p>
-<a class="btn btn-gold" href="mailto:{{ site.email }}">Email Daryl →</a> &nbsp; <a class="btn btn-ghost" href="https://dwashington62.hcommons.org/">Humanities Commons</a>
+<div class="actions"><a class="btn btn-gold" href="mailto:{{ site.email }}">Email Daryl →</a><a class="btn btn-ghost" href="{{ site.url | escape }}">Humanities Commons</a></div>
 </div></section>

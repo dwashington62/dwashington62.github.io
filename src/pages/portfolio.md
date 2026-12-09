@@ -50,15 +50,15 @@ tags: "pages"
 <p><strong>Digital Storytelling: </strong>Brings research into conversation with lived experience through narration, audio, video, images, maps, oral histories, and archival materials. Portfolio concept: Whose Christianity? Whose Nation? Whose Story?</p>
 <p><strong>Community-Centered Archival Practice: </strong>Treats preservation, description, interpretation, access, and visibility as practices that shape public memory, asking who created a record, who may interpret it, whose perspective is missing, and what ethical responsibilities accompany digital preservation.</p>
 <h2>7. Digital Projects</h2>
-<p><strong>Project 01 · Mapping Christian Hegemony</strong></p>
+<h3>Project 01 · Mapping Christian Hegemony</h3>
 <p>Format: Interactive map<br/>Focus: Land, institutions, Christian power, nationalism, and contested memory<br/>Purpose: Make spatial relationships visible and invite theological reflection on land and power.</p>
-<p><strong>Project 02 · The Architecture of Christian Hegemony</strong></p>
+<h3>Project 02 · The Architecture of Christian Hegemony</h3>
 <p>Format: Network visualization<br/>Focus: Connections among theological narratives, institutions, political movements, and structures of power<br/>Purpose: Show Christian hegemony as a relational system rather than an isolated belief.</p>
-<p><strong>Project 03 · Language, Nation, and Belonging</strong></p>
+<h3>Project 03 · Language, Nation, and Belonging</h3>
 <p>Format: Text analysis and interpretive visualization<br/>Focus: Language of Christianity, nation, freedom, race, authority, and belonging<br/>Purpose: Investigate how language forms theological and political imagination.</p>
-<p><strong>Project 04 · Whose Christianity? Whose Nation? Whose Story?</strong></p>
+<h3>Project 04 · Whose Christianity? Whose Nation? Whose Story?</h3>
 <p>Format: Digital storytelling / multimedia exhibit<br/>Focus: Historical counternarratives and lived experiences<br/>Purpose: Bring public theology, memory, and community voices into conversation.</p>
-<p><strong>Project 05 · Decolonial Christian Formation</strong></p>
+<h3>Project 05 · Decolonial Christian Formation</h3>
 <p>Format: Public digital teaching modules<br/>Focus: Formation, shared power, historical consciousness, justice, and unity in Christ<br/>Purpose: Move the research from interpretation toward congregational practice.</p>
 <h2>8. Christian Formation</h2>
 <p>The goal of this portfolio is not merely to diagnose Christian hegemony. My work asks what forms of Christian discipleship must be cultivated in response. The digital artifacts can become teaching resources through which communities examine historical narratives, recognize relationships of power, listen to neglected voices, engage Scripture and theology, and practice forms of belonging grounded in Christ rather than domination.</p>

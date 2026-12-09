@@ -1,0 +1,26 @@
+---
+permalink: /feed/feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- set posts = collections.posts | reverse %}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>{{ site.blogTitle | escape }}</title>
+  <subtitle>{{ site.blogIntro | escape }}</subtitle>
+  <id>{{ "/blog/" | absoluteUrl(site.publicUrl) | escape }}</id>
+  <link href="{{ "/blog/" | absoluteUrl(site.publicUrl) | escape }}"/>
+  <link rel="self" type="application/atom+xml" href="{{ page.url | absoluteUrl(site.publicUrl) | escape }}"/>
+  <updated>{{ (posts[0].date or page.date) | dateTime }}</updated>
+  <author><name>{{ site.name | escape }}</name><uri>{{ site.publicUrl | escape }}</uri></author>
+  <generator uri="https://www.11ty.dev/" version="{{ generatorVersion }}">Eleventy</generator>
+  {%- for post in posts %}
+  {%- set url = post.url | absoluteUrl(site.publicUrl) %}
+  <entry>
+    <title>{{ post.data.title | escape }}</title>
+    <id>{{ url | escape }}</id>
+    <link href="{{ url | escape }}"/>
+    <updated>{{ post.date | dateTime }}</updated>
+    <summary>{{ (post.data.summary or post.data.title) | escape }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>

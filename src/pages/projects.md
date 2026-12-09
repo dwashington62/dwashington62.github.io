@@ -14,27 +14,27 @@ tags: "pages"
 <p>I approach Digital Humanities not simply as technological practice, but as a form of <strong>public theology and Christian formation</strong>. Through digital mapping, network analysis, archives, visualization, textual interpretation, and storytelling, these projects seek to expose structures of domination, recover marginalized voices, and cultivate alternative Christian imaginations rooted in justice, liberation, and shared belonging.</p>
 <hr/>
 <p><strong>Featured Project</strong></p>
-<p><strong>01. Christ in the Rubble</strong></p>
+<h2>01. Christ in the Rubble</h2>
 <p><strong>Theology, Empire &amp; Christian Witness</strong></p>
 <p>The <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a> project examines Christian witness in contexts of violence and argues against sanitized and triumphalist theological narratives. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
 <p>The project places this theological challenge in conversation with James Cone, Thomas Long, Steven Newcomb, Willie James Jennings, and Jemar Tisby, particularly around empire, colonial domination, suffering, land, racial hierarchy, and Christian silence. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
-<p><strong>Research Question</strong></p>
+<h3>Research Question</h3>
 <p>Where do Christians learn to locate Christ: among those suffering under structures of domination, or within narratives that protect stability, power, and national identity?</p>
 <p><strong>DH Methods:</strong><br/>Digital storytelling · Comparative textual analysis · Concept mapping · Public theology</p>
 <p><strong>Project Development:</strong><br/>Transform the presentation into an interactive theological exhibit connecting theologians, concepts, historical structures, and contemporary Christian witness.</p>
 <p><strong>Artifact:</strong> <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a> <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
 <hr/>
-<p><strong>02. Mapping Christian Hegemony</strong></p>
+<h2>02. Mapping Christian Hegemony</h2>
 <p><strong>Making Systems of Power Visible</strong></p>
 <p><strong>Network Analysis · Concept Mapping · Historical Visualization</strong></p>
 <p>How are Christianity, empire, colonialism, racial formation, nationalism, and Christian nationalism connected?</p>
 <p>This project visualizes those relationships rather than treating them as isolated theological or historical problems.</p>
-<p><strong>Mapping the Network</strong></p>
+<h3>Mapping the Network</h3>
 <p><strong>Christianity → Empire → Colonialism → Race → Nationalism → Christian Nationalism</strong></p>
 <p>The project would also introduce decolonial, Black, Indigenous, liberationist, and public theological counter voices into the network.</p>
-<p><strong>Guiding Question</strong></p>
+<h3>Guiding Question</h3>
 <p>What becomes visible when Christian hegemony is represented as a network rather than described only through prose?</p>
-<p><strong>Potential Digital Outputs</strong></p>
+<h3>Potential Digital Outputs</h3>
 <ul>
 <li>Interactive network map</li>
 <li>Scholar and concept visualization</li>
@@ -44,16 +44,16 @@ tags: "pages"
 <li>Public-facing interpretive essays</li>
 </ul>
 <hr/>
-<p><strong>03. Doctrine of Discovery Digital Archive</strong></p>
+<h2>03. Doctrine of Discovery Digital Archive</h2>
 <p><strong>Theology, Colonialism &amp; Counter-Memory</strong></p>
 <p><strong>Digital Archive · Decolonial Research · Community Memory</strong></p>
 <p>This project investigates relationships between Christian theological claims and colonial domination.</p>
 <p>My <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a> already creates one entry point through Steven Newcomb‘s analysis of the Doctrine of Discovery and cognitive imperialism. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
 <p>Instead of producing only a conventional bibliography, this project imagines a digital archive connecting historical documents, theological arguments, Indigenous critiques, biblical interpretation, and contemporary Christian responses.</p>
-<p><strong>Guiding Question</strong></p>
+<h3>Guiding Question</h3>
 <p>How can a digital archive expose theological structures of domination without reproducing the silencing practices of colonial archives?</p>
 <hr/>
-<p><strong>04. The Christian Imagination</strong></p>
+<h2>04. The Christian Imagination</h2>
 <p><strong>Land, Race, Belonging &amp; Power</strong></p>
 <p><strong>Textual Analysis · Concept Mapping · Decolonial Theology</strong></p>
 <p>This project develops my engagement with Willie James Jennings and the relationship among Christianity, land, racial hierarchy, colonial identity, and Christian imagination identified in <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a>. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
@@ -61,17 +61,17 @@ tags: "pages"
 <p><strong>LAND</strong> • <strong>BELONGING</strong> • <strong>RACE</strong> • <strong>POSSESSION</strong> • <strong>EMPIRE</strong> • <strong>NATION</strong> • <strong>LIBERATION</strong></p>
 <p>Instead of presenting scholars as isolated voices, the interface would help visitors discover where theological ideas intersect, conflict, and create alternative possibilities.</p>
 <hr/>
-<p><strong>05. Resisting Christian Nationalism</strong></p>
+<h2>05. Resisting Christian Nationalism</h2>
 <p><strong>A Digital Theology Map</strong></p>
 <p><strong>Data Visualization · Political Theology · Public Scholarship</strong></p>
 <p>This project serves as a central digital expression of my larger DMin research.</p>
 <p>An interactive map would examine relationships among:</p>
 <p><strong>Christian Nationalism</strong><br/>↓<br/><strong>Christian Hegemony</strong><br/>↓<br/><strong>Race + Colonialism + National Identity</strong><br/>↓<br/><strong>Theological Legitimation of Power</strong></p>
 <p>Alongside this genealogy, the map would introduce theological counter-traditions rooted in liberation, decoloniality, justice, and marginalized Christian witness.</p>
-<p><strong>Guiding Question</strong></p>
+<h3>Guiding Question</h3>
 <p>How might digital visualization expose relationships between theology, political power, historical memory, and national identity that conventional scholarship can leave difficult to see?</p>
 <hr/>
-<p><strong>06. Voices from the Margins</strong></p>
+<h2>06. Voices from the Margins</h2>
 <p><strong>Building a Theological Counter-Archive</strong></p>
 <p><strong>Digital Storytelling · Counter-Archive · Public Theology</strong></p>
 <p>The theological foundation of this project appears in <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a>, where Palestinian testimony is presented as something theological witness must take seriously rather than dismiss as political inconvenience. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
@@ -80,7 +80,7 @@ tags: "pages"
 <p><strong>Marginalized communities are not objects of theological study.</strong></p>
 <p><strong>They are producers of theological knowledge.</strong></p>
 <hr/>
-<p><strong>07. Lament, Truth-Telling &amp; Resistance</strong></p>
+<h2>07. Lament, Truth-Telling &amp; Resistance</h2>
 <p><strong>Digital Theology for Christian Formation</strong></p>
 <p><strong>Scripture · Digital Storytelling · Worship · Formation</strong></p>
 <p>This project develops the tension between lament and sanitized faith that appears in my <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a>. The presentation describes lament as truth-telling and emphasizes theology’s accountability to embodied suffering. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
@@ -97,7 +97,7 @@ tags: "pages"
 </ul>
 <p>The purpose is to move theological research beyond analysis and toward <strong>Christian formation</strong>.</p>
 <hr/>
-<p><strong>Digital Humanities Methods</strong></p>
+<h2>Digital Humanities Methods</h2>
 <p><strong>How I Work</strong></p>
 <p><strong>🗺</strong><strong> Digital Mapping</strong></p>
 <p>Tracing theological ideas, historical events, institutions, communities, and structures across space.</p>
@@ -114,12 +114,12 @@ tags: "pages"
 <p><strong>✦</strong><strong> Public Theology</strong></p>
 <p>Moving DMin scholarship beyond the academy into resources accessible to congregations, clergy, students, and communities.</p>
 <hr/>
-<p><strong>From Research to Formation</strong></p>
+<h2>From Research to Formation</h2>
 <p>My projects ultimately ask what Digital Humanities can contribute to <strong>Christian formation</strong>.</p>
 <p>If Christian hegemony is sustained partly through theological narratives, historical memory, selective empathy, and habits of imagining God and neighbor, resistance requires more than intellectual critique.</p>
 <p>It requires alternative practices of formation.</p>
 <p>The <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416&amp;EntityRepresentationId=7ef77faa-84ac-4d6f-80dd-af39c82986e7" rel="noopener">Christ_in_the_Rubble_Chapter_2_Presentation.pptx</a> provides an important example by connecting Christian hegemony with selective empathy, sanitized narratives, and failure to recognize oppressed communities as theological agents. <a href="https://onedrive.live.com/personal/ed76d5910f202416/_layouts/15/doc.aspx?resid=033be856-0a0b-40a1-aa2b-e95a88de6abd&amp;cid=ed76d5910f202416" rel="noopener">[Christ_in_…ation.pptx | PowerPoint]</a></p>
-<p><strong>The Project Method</strong></p>
+<h3>The Project Method</h3>
 <p><strong>RESEARCH → MAP → INTERPRET → FORM → WITNESS</strong></p>
 <p><strong>Research</strong><br/>Recover histories, theological texts, testimony, and counternarratives.</p>
 <p>↓</p>
@@ -131,6 +131,6 @@ tags: "pages"
 <p>↓</p>
 <p><strong>Witness</strong><br/>Move scholarship toward liberative Christian practice and public theology.</p>
 <hr/>
-<p><strong>Explore the Research</strong></p>
+<h2>Explore the Research</h2>
 <p><strong>Can Digital Humanities help Christians see what dominant theological narratives have taught us not to see?</strong></p>
 <p>My projects address this question by bringing <strong>digital methods, decolonial theology, political theology, public theology, and Christian formation</strong> into sustained conversation.</p>

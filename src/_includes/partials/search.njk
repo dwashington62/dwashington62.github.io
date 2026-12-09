@@ -1,8 +1,9 @@
 <dialog class="search-modal" aria-labelledby="search-title" data-pagefind-ignore="all">
-<form method="dialog"><button class="close" type="submit">Close<span class="visually-hidden"> search</span></button></form>
+<form method="dialog"><button class="close" type="submit" autofocus>Close<span class="visually-hidden"> search</span></button></form>
 <h2 id="search-title">Search the site</h2>
 <p class="search-hint">Tip: press <kbd>Ctrl</kbd> + <kbd>K</kbd> (or <kbd>⌘</kbd> + <kbd>K</kbd> on a Mac) to open search from any page. Press <kbd>Esc</kbd> to close.</p>
+<p class="search-status" role="status"></p>
+<p class="visually-hidden" id="search-results-status" role="status"></p>
 <div id="search"></div>
 </dialog>
-<script src="/pagefind/pagefind-ui.js"></script>
 <script src="/assets/js/search.js" defer></script>

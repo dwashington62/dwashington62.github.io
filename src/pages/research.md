@@ -9,12 +9,12 @@ layout: "layouts/page.njk"
 tags: "pages"
 ---
 
-<h3>Digital Humanities as Public Ministry</h3>
+<h2>Digital Humanities as Public Ministry</h2>
 <p>Explore This Digital Humanities Project its approach to Public Ministry</p>
 <div>
 <div><a href="/research/dmin-proposal/">read more</a></div>
 </div>
-<h3>Digital Humanities Portfolio by Daryl Washigton</h3>
+<h2>Digital Humanities Portfolio by Daryl Washigton</h2>
 <div>
 <div><a href="/portfolio/">Read more</a></div>
 </div>

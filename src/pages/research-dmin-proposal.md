@@ -36,7 +36,21 @@ tags: "pages"
 <h3>3.4 — Hcommons Web Publishing</h3>
 <p>The question of where and how knowledge is published is inseparable from the question of who that knowledge serves. Conventional academic publishing — with its paywalls, its prestige hierarchies, its lengthy review timelines, and its institutional subscription requirements — effectively ensures that the communities most directly affected by theological formation research are the least likely to be able to access it. Humanities Commons (Hcommons) represents a deliberate counter-institutional alternative: an open, peer-governed platform that refuses paywalls and institutional gatekeeping, making scholarship freely available to anyone with internet access. This project will use Hcommons as its primary publication and community-building platform, publishing all project outputs — maps, text analysis reports, network visualizations, and theological reflections — openly so that communities, not just academic institutions, can access, engage, and respond.</p>
 <p>The use of Hcommons groups and the CORE repository will also enable this project to build a networked community of DMin practitioners, public theologians, and community ministry workers around the theme of decolonial formation — creating infrastructure for ongoing conversation rather than a one-time publication event. Situated within the frameworks developed throughout this proposal, Hcommons embodies Gallon’s principle of strategic legibility: it allows scholars to make their work visible on their own terms, outside the extractive logics of commercial publishing. It embodies Parham’s principle of reciprocity by prioritizing community access over institutional prestige. And it enacts the decolonial commitment that runs through this entire project: that knowledge produced in partnership with marginalized communities should be returned to those communities in usable, accessible form — not locked behind institutional walls.</p>
-<figure><table><tbody><tr><td><strong>Methodological Summary</strong> DH Method Primary Tools Ministerial Function Spatial Mapping ArcGIS, Palladio, Google My Maps Accountability; geographic visibility of inclusion/exclusion Text Analysis Voyant Tools, AntConc, Python NLP Prophetic reading; surfacing silence and dominant vocabularies Network Analysis Gephi, Palladio, NodeXL Reciprocity; mapping power asymmetries in knowledge production Web Publishing Hcommons / CORE Repository Strategic legibility; open community access over institutional gatekeeping</td></tr></tbody></table></figure>
+<h3>Methodological Summary</h3>
+<dl>
+<dt>Spatial Mapping</dt>
+<dd><strong>Primary tools:</strong> ArcGIS, Palladio, Google My Maps</dd>
+<dd><strong>Ministerial function:</strong> Accountability; geographic visibility of inclusion/exclusion</dd>
+<dt>Text Analysis</dt>
+<dd><strong>Primary tools:</strong> Voyant Tools, AntConc, Python NLP</dd>
+<dd><strong>Ministerial function:</strong> Prophetic reading; surfacing silence and dominant vocabularies</dd>
+<dt>Network Analysis</dt>
+<dd><strong>Primary tools:</strong> Gephi, Palladio, NodeXL</dd>
+<dd><strong>Ministerial function:</strong> Reciprocity; mapping power asymmetries in knowledge production</dd>
+<dt>Web Publishing</dt>
+<dd><strong>Primary tools:</strong> Hcommons / CORE Repository</dd>
+<dd><strong>Ministerial function:</strong> Strategic legibility; open community access over institutional gatekeeping</dd>
+</dl>
 <h2>SECTION 4: EVALUATION CRITERIA AND ACCOUNTABILITY FRAMEWORK</h2>
 <h3>4.1 — Strategic Legibility</h3>
 <p>Strategic legibility, as theorized by Kim Gallon, names the capacity of marginalized communities and scholars to make themselves visible to dominant institutions on their own terms — not as objects of study or recipients of charity, but as subjects of knowledge with intellectual authority. For this project, the evaluative question is: does the project make marginalized formation voices visible to the academy and the church without co-opting them? Success in this dimension cannot be measured merely by the number of publications produced or the scholarly citations accumulated. It requires ongoing accountability to the communities whose voices the project engages: Do those communities feel that their perspectives have been represented faithfully? Do they retain ownership of their own stories? Has the project created conditions under which they can speak for themselves, rather than conditions under which their speech is mediated and authorized by the researcher?</p>
