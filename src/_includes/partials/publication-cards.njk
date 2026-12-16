@@ -1,0 +1,19 @@
+{% macro publicationCards(items, logo, headingLevel) %}
+<div class="publication-grid">
+{% for publication in items %}
+<article class="card publication-card">
+  <div class="publication-card-header">
+    <img class="publication-avatar" src="{{ logo | escape }}" alt="" width="56" height="56">
+    <p class="post-meta">{{ publication.source | escape }}</p>
+  </div>
+  {% if headingLevel == 2 %}
+  <h2>{{ publication.title | escape }}</h2>
+  {% else %}
+  <h3>{{ publication.title | escape }}</h3>
+  {% endif %}
+  <p class="publication-snippet">{{ publication.summary | escape }}</p>
+  <a class="btn btn-outline publication-read-more" href="{{ publication.url | escape }}">Read: {{ publication.title | escape }}</a>
+</article>
+{% endfor %}
+</div>
+{% endmacro %}

@@ -8,5 +8,20 @@ layout: layouts/base.njk
 {{ content | safe }}
 </div>
 {% if canonical %}<p class="canonical-note">Originally published on <a class="text-link" href="{{ canonical | escape }}" rel="noopener">Humanities Commons</a>.</p>{% endif %}
-<p><a class="btn btn-outline" href="/blog/">← All posts</a></p>
+{% set adjacentPosts = collections.posts | postNavigation(page.url) %}
+<nav class="post-navigation" aria-label="Post navigation">
+{% if adjacentPosts.previous %}
+<a class="post-nav-button post-nav-previous" rel="prev" href="{{ adjacentPosts.previous.url | escape }}">
+  <span class="post-nav-direction"><span aria-hidden="true">←</span> Previous post</span>
+  <span class="post-nav-title">{{ adjacentPosts.previous.data.title | escape }}</span>
+</a>
+{% endif %}
+{% if adjacentPosts.next %}
+<a class="post-nav-button post-nav-next" rel="next" href="{{ adjacentPosts.next.url | escape }}">
+  <span class="post-nav-direction">Next post <span aria-hidden="true">→</span></span>
+  <span class="post-nav-title">{{ adjacentPosts.next.data.title | escape }}</span>
+</a>
+{% endif %}
+</nav>
+<div class="post-return"><a class="btn btn-outline" href="/blog/"><svg class="list-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10"/></svg>All posts</a></div>
 </article>

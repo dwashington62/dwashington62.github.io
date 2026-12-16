@@ -12,6 +12,19 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("dateTime", (date) => new Date(date).toISOString());
   eleventyConfig.addFilter("absoluteUrl", (path, base) => new URL(path, base).href);
   eleventyConfig.addFilter("twtxtTitle", (title) => title.replace(/\s+/g, " ").trim());
+  eleventyConfig.addFilter("postNavigation", (posts, currentUrl) => {
+    const chronologicalPosts = [...posts].sort(
+      (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime(),
+    );
+    const currentIndex = chronologicalPosts.findIndex((post) => post.url === currentUrl);
+
+    return {
+      previous: currentIndex > 0 ? chronologicalPosts[currentIndex - 1] : null,
+      next: currentIndex >= 0 && currentIndex < chronologicalPosts.length - 1
+        ? chronologicalPosts[currentIndex + 1]
+        : null,
+    };
+  });
 
   // Build the Pagefind search index after every build, including dev rebuilds
   eleventyConfig.on("eleventy.after", () => {

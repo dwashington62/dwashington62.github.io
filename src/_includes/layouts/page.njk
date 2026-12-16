@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 ---
-<article class="post-body page-body">
+<article class="post-body page-body{% if page.url == '/publications/' %} publications-page{% endif %}">
 <p class="eyebrow">Resisting Nationalism and Christian Hegemony</p>
 <h1>{{ title }}</h1>
 <div class="prose">

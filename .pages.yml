@@ -7,6 +7,7 @@ content:
   - name: posts
     label: Blog Posts
     type: collection
+    icon: ListView
     path: src/blog
     filename: "{year}-{month}-{day}-{primary}.md"
     view:
@@ -57,6 +58,9 @@ content:
       - { name: name, label: Site name, type: string }
       - { name: tagline, label: Tagline, type: string }
       - { name: description, label: Description, type: text }
+      - { name: logo, label: Site logo, type: image }
+      - { name: favicon, label: Favicon, type: image }
+      - { name: faviconType, label: Favicon MIME type, type: string }
       - { name: url, label: Humanities Commons URL, type: string }
       - { name: blogIntro, label: Blog intro, type: text }
       - { name: email, label: Contact email, type: string }
@@ -64,3 +68,24 @@ content:
       - { name: blogTitle, label: Blog title, type: string }
       - { name: licenseUrl, label: Content license URL, type: string }
       - { name: orcid, label: ORCID link, type: string }
+      - { name: commonsProfile, label: Humanities Commons profile, type: string }
+
+  - name: homepage
+    label: Homepage Template
+    type: file
+    path: src/index.njk
+    format: code
+    operations: false
+
+  - name: publications
+    label: Publications
+    type: file
+    path: src/_data/publications.json
+    format: json
+    list: true
+    operations: false
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: source, label: Publisher or date, type: string }
+      - { name: summary, label: Snippet, type: text }
+      - { name: url, label: Publication URL, type: string, required: true }

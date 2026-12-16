@@ -11,10 +11,10 @@ permalink: /
 <p class="lead">Exploring how faith, history, and digital tools can expose systems of domination, recover marginalized narratives, and help Christian communities practice liberation, shared power, and unity in Christ.</p>
 <div class="actions"><a class="btn btn-gold" href="#projects">Explore the Work <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#research">Read the Vision</a></div>
 </div>
-<img class="hero-image" src="/assets/images/Designer.png"
-  srcset="/assets/images/Designer.png 800w, /assets/images/hero-scene.webp 1440w"
+<img class="hero-image" src="/assets/images/hero-scene.webp"
+  srcset="/assets/images/hero-scene-800.webp 800w, /assets/images/hero-scene.webp 1440w"
   sizes="(min-width: 96rem) 670px, (min-width: 84rem) 44vw, (min-width: 44rem) 41vw, 94vw"
-  width="1440" height="1080" alt="White wooden church with a cross atop its steeple" fetchpriority="high">
+  width="1440" height="1080" alt="Memorial stone listing people, land, faith, justice, and belonging, with a church and city at sunset" fetchpriority="high">
 </section>
 
 <section id="methods" class="methods" aria-labelledby="methods-title"><h2 class="visually-hidden" id="methods-title">Methods</h2><ul class="wrap" role="list">
@@ -29,7 +29,7 @@ permalink: /
 <aside class="band" aria-label="Guiding conviction"><q>Another world is possible, and a more faithful church can help build it.</q><div class="tags">Faith / Justice / Memory / Belonging</div></aside>
 
 <section id="about" class="about" aria-labelledby="about-title">
-<img class="photo" src="/assets/images/portrait.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="Daryl M. Washington smiling in a blue suit and glasses">
+<img class="photo" src="/assets/images/portrait.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Daryl M. Washington smiling in a blue suit and glasses">
 <div class="bio"><p class="eyebrow">Pastor &nbsp;|&nbsp; Teacher &nbsp;|&nbsp; Scholar &nbsp;|&nbsp; Public Theologian</p><h2 id="about-title">About Me</h2>
 <p>I am Daryl M. Washington, a Doctor of Ministry candidate, pastor, teacher, and public theologian. My work sits at the intersection of faith, decolonial thought, and digital humanities. I am committed to helping communities recognize and resist Christian nationalism and other systems of domination, while cultivating practices of Christian formation rooted in justice, shared power, and unity in Christ.</p>
 <a class="btn btn-outline" href="/about/">Read My Full Story →</a></div>
@@ -64,12 +64,9 @@ permalink: /
 
 <section id="publications" class="block alt"><div class="wrap">
 <p class="eyebrow">Publications &amp; Presentations</p><h2 class="section-title">Selected Work</h2>
-<ul class="list">
-<li><b>Washington, Daryl M. “DH Resisting Nationalism and Christian Hegemony”</b><span>PowerPoint presentation · December 9, 2026 · <a href="https://doi.org/10.17613/zaj98-cyq78" rel="noopener">https://doi.org/10.17613/zaj98-cyq78</a></span></li>
-<li><b>“Digital Humanities as Public Ministry: Reimagining Formation Beyond Christian Hegemony”</b><span><em>Public Theology</em>, October 9, 2026 · also delivered as a presentation</span></li>
-<li><b>“Digital Humanities as Public Ministry: Mapping Power, Resisting Hegemony, and Forming Leaders for a Digital Age”</b><span>Humanities Commons, October 9, 2026</span></li>
-<li><b>“Why DH Belongs in the DMin Classroom: A Manifesto for Public Theology”</b><span>Humanities Commons, October 9, 2026</span></li>
-</ul></div></section>
+{% from "partials/publication-cards.njk" import publicationCards %}
+{{ publicationCards(publications, site.logo, 3) }}
+</div></section>
 
 
 <section id="explore" class="block" aria-labelledby="explore-title"><div class="wrap">
@@ -92,7 +89,7 @@ permalink: /
   <p>{{ post.data.summary }}</p>
 </article>
 {%- endfor %}
-</div><a class="btn btn-outline" href="/blog/">View All Posts →</a></div></section>
+</div><a class="btn btn-outline all-posts-link" href="/blog/"><svg class="list-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10"/></svg>View All Posts</a></div></section>
 
 <section id="contact" class="contact"><div class="wrap">
 <p class="eyebrow">Contact</p><h2 class="section-title">Let's Connect</h2>

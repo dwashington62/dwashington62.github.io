@@ -9,4 +9,5 @@ layout: "layouts/page.njk"
 tags: "pages"
 ---
 
-<p><a href="https://publictheology.com/title-digital-humanities-as-public-ministry-reimagining-formation-beyond-christian-hegemony" rel="noopener">https://publictheology.com/title-digital-humanities-as-public-ministry-reimagining-formation-beyond-christian-hegemony</a></p>
+{% from "partials/publication-cards.njk" import publicationCards %}
+{{ publicationCards(publications, site.logo, 2) }}
